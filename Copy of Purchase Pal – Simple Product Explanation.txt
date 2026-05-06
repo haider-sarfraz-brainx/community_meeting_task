@@ -1,0 +1,60 @@
+﻿Purchase Pal – Simple Product Explanation
+Purchase Pal helps users buy everyday items at the lowest possible price, without worrying about which store sells what.
+Users focus only on what they want to buy, and the app finds the cheapest options available.
+________________
+
+
+Step 1: Sign Up or Log In
+When users open Purchase Ban, they first:
+* Sign up if they are new, or
+* Log in if they already have an account
+This allows the app to save their lists and purchase history.
+________________
+
+
+Step 2: Choose How to Create a List
+After logging in, users choose one of two ways to create a shopping list:
+1. Import a previous purchase list, or (Only if/when stores will allow a link to their account.  I am looking for advice on how to approach our stores with this request?)
+2. Create a new list manually
+________________
+
+
+Step 3A: Import Previous Purchase History
+user can:
+* Scan the barcodes of products they previously bought  Or search using product name or brand.
+* This helps rebuild their purchase history manually
+This ensures users can save and reuse past shopping data.
+________________
+
+
+Step 3B: Create  shopping list
+When creating a new list, users:
+* User can select the items from the purchase history list
+* User can also search the new items and add them in the shopping list
+The list contains items only, not store-specific products.
+Once all items are added, the user clicks Next.
+________________
+
+
+Step 4: Find the Cheapest Options
+After the list is finalized, Purchase Pal:
+* Searches its database of grocery stores
+* Finds the cheapest available option for each item
+The database is built from several major stores, initially focusing on 4–5 priority stores.
+________________
+
+
+Step 5: Final Purchase List
+The app generates a final purchase list that shows:
+* Each item the user wants
+* The best-priced option store specific for each item
+This removes the need for manual price comparison.
+________________
+
+
+Key Design Understanding
+* Users think in items, not stores
+* Price comparison happens automatically  (Should also be able to visually demonstrate prices at each store by comparison.  User can either see overall pricing at a single store or choose store based on list.)
+* The experience should feel simple, fast, and helpful
+* (App should be able to create the list to be exported into text or pdf.  Some stores will allow this to be imported on their website.)
+At present I would like to focus less on Design and stay in line with the design in my UX presentation.  We will move to
