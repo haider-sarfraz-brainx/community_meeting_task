@@ -1,6 +1,0 @@
-mixin AppMixin {
-
-}
-
-
-

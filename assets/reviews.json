@@ -1,0 +1,1084 @@
+{
+  "reviews": [
+    {
+      "id": "r001",
+      "text": "Love the new dashboard. The app froze when I tried to submit a payment though.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r002",
+      "text": "Login keeps timing out on mobile data.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r003",
+      "text": "Great app, saves me a lot of time every week.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r004",
+      "text": "Would love dark mode.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r005",
+      "text": "Payment failed but money was deducted from my account.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r006",
+      "text": "Not bad.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r007",
+      "text": "The latest update feels slower.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r008",
+      "text": "Please add CSV export.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r009",
+      "text": "Everything works perfectly for me.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r010",
+      "text": "I can't upload receipts larger than 5MB.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r011",
+      "text": "Works.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r012",
+      "text": "Notifications arrive way too late.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r013",
+      "text": "Amazing support team.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r014",
+      "text": "App crashed during a client meeting.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r015",
+      "text": "Need Face ID support on iPad.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r016",
+      "text": "The charts look great.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r017",
+      "text": "Why am I being logged out every day?",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r018",
+      "text": "Search results don't make sense sometimes.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r019",
+      "text": "First review!",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r020",
+      "text": "Dashboard loads forever on hotel WiFi.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r021",
+      "text": "The onboarding process is confusing.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r022",
+      "text": "Would be great to compare monthly trends.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r023",
+      "text": "Five stars.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r024",
+      "text": "Something feels off after the update.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r025",
+      "text": "Our team couldn't access records for about an hour yesterday.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r026",
+      "text": "Love the product but reliability needs work.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r027",
+      "text": "Push notifications stopped completely.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r028",
+      "text": "Export to PDF is excellent.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r029",
+      "text": "Please integrate with Slack.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r030",
+      "text": "Loading spinner never disappears.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r031",
+      "text": "I may be doing something wrong but I can't find account settings.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r032",
+      "text": "Excellent app overall.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r033",
+      "text": "Payment screen becomes blank occasionally.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r034",
+      "text": "App seems faster now.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r035",
+      "text": "Can we schedule reports?",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r036",
+      "text": "Search works much better than before.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r037",
+      "text": "Battery drain is noticeable lately.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r038",
+      "text": "Nice.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r039",
+      "text": "I got charged twice.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r040",
+      "text": "The new colors are easier on the eyes.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r041",
+      "text": "Not sure if bug or feature.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r042",
+      "text": "App crashes when rotating phone during checkout.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r043",
+      "text": "Add support for multiple workspaces.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r044",
+      "text": "My manager asked me to install this.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r045",
+      "text": "Login issue seems fixed now.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r046",
+      "text": "Best app in its category.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r047",
+      "text": "Uploading images is painfully slow.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r048",
+      "text": "We need audit logs.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r049",
+      "text": "It keeps asking me to rate the app.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r050",
+      "text": "Great experience so far.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r051",
+      "text": "Something is definitely slower.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r052",
+      "text": "Face ID works sometimes.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r053",
+      "text": "Would love calendar integration.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r054",
+      "text": "The update solved one issue and created another.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r055",
+      "text": "Couldn't process payroll because the app froze.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r056",
+      "text": "Thank you for finally fixing exports.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r057",
+      "text": "The interface is clean.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r058",
+      "text": "Reports failed to generate this morning.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r059",
+      "text": "A bulk edit feature would help.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r060",
+      "text": ":+1:",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r061",
+      "text": "Customer support responded quickly.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r062",
+      "text": "The app randomly closes.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r063",
+      "text": "It works most of the time.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r064",
+      "text": "Need better filters.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r065",
+      "text": "Notifications are duplicated.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r066",
+      "text": "My saved preferences disappeared after update.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r067",
+      "text": "Downloaded today.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r068",
+      "text": "Reports are beautiful.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r069",
+      "text": "Password reset email never arrived.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r070",
+      "text": "Can you add Microsoft Teams integration?",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r071",
+      "text": "Not convinced yet.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r072",
+      "text": "Login screen loops forever.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r073",
+      "text": "Love the reporting module.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r074",
+      "text": "Syncing takes much longer than before.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r075",
+      "text": "Everything seems okay.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r076",
+      "text": "Allow multiple users to edit simultaneously.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r077",
+      "text": "I accidentally deleted data and couldn't recover it.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r078",
+      "text": "Works well on Android.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r079",
+      "text": "Payment confirmation screen is unreliable.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r080",
+      "text": "Dark mode please.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r081",
+      "text": "Charts are fantastic but exports are limited.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r082",
+      "text": "We lost access to customer data for 30 minutes.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r083",
+      "text": "The app feels smoother recently.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r084",
+      "text": "Can't attach files from Google Drive.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r085",
+      "text": "Maybe I'm missing something.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r086",
+      "text": "Search is inaccurate for merchant names.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r087",
+      "text": "Love it.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r088",
+      "text": "Please add offline mode.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r089",
+      "text": "Notifications are either too many or none.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r090",
+      "text": "The support team deserves a raise.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r091",
+      "text": "White screen on startup occasionally.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r092",
+      "text": "Data sync seems stuck sometimes.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r093",
+      "text": "Great idea, average execution.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r094",
+      "text": "I would like custom notification schedules.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r095",
+      "text": "No complaints.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r096",
+      "text": "The app forgot my login again.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r097",
+      "text": "Export failed right before a board meeting.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r098",
+      "text": "Amazing app when it works.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r099",
+      "text": "Testing.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r100",
+      "text": "I missed an important customer call because the notification came too late.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r101",
+      "text": "The new dashboard looks fantastic and is much easier to navigate than before. However, report generation took almost 5 minutes this morning, and I would love the ability to schedule reports automatically.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r102",
+      "text": "Really impressed with the clean UI and how quickly I can find customer records now. That said, notifications are still arriving late for me, and support for custom notification schedules would be very useful.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r103",
+      "text": "The latest redesign is a big improvement and the charts are beautiful. Unfortunately, the app froze while exporting a PDF yesterday. Please consider adding Excel export as well.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r104",
+      "text": "Love how smooth the app feels after the recent update and the new color palette is much better. Search accuracy still needs improvement though, especially for merchant names. It would also be great to have advanced filters.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r105",
+      "text": "The onboarding experience is much clearer now and our team adopted the app very quickly. We still experience occasional crashes when uploading larger files, and integration with Microsoft Teams would help our workflow.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r106",
+      "text": "The reporting module is one of the best I've used and the interface feels very polished. Unfortunately, syncing data has become noticeably slower recently. I'd also like to see an offline mode for traveling employees.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r107",
+      "text": "Overall this is a great product and reliability has improved a lot over the past few months. However, I was logged out twice this week for no reason. Support for multiple workspaces would make the app even better.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    },
+    {
+      "id": "r108",
+      "text": "The app works well most of the time and the recent performance improvements are noticeable. Unfortunately, notifications are sometimes duplicated and other times never arrive. Calendar integration would be a valuable addition.",
+      "rating": null,
+      "scores": null,
+      "badge": null,
+      "badgeOverride": null,
+      "rationale": null,
+      "categorized": false
+    }
+  ]
+}
